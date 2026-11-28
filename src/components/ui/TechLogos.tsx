@@ -249,6 +249,117 @@ export const AssemblyAiIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6",
   </svg>
 );
 
+export const OpenAiIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z" />
+  </svg>
+);
+
+export const WebrtcIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M11.9998.3598c-2.8272 0-5.1456 2.1733-5.3793 4.94a5.4117 5.4117 0 00-1.2207-.1401C2.418 5.1597 0 7.5779 0 10.5603c0 2.2203 1.341 4.1274 3.2568 4.957a5.3734 5.3734 0 00-.7372 2.7227c0 2.9823 2.4175 5.4002 5.4002 5.4002 1.6627 0 3.1492-.7522 4.1397-1.934.9906 1.1818 2.4773 1.934 4.1398 1.934 2.983 0 5.4004-2.418 5.4004-5.4002 0-.9719-.258-1.883-.7073-2.6708C22.7283 14.7068 24 12.8418 24 10.6795c0-2.9823-2.4175-5.4006-5.3998-5.4006-.417 0-.8223.049-1.2121.1384C17.2112 2.5949 14.867.3598 11.9998.3598zm-5.717 6.8683h10.5924c.7458 0 1.352.605 1.352 1.3487v7.6463c0 .7438-.6062 1.3482-1.352 1.3482h-3.6085l-7.24 3.5491 1.1008-3.5491h-.8447c-.7458 0-1.3522-.6044-1.3522-1.3482V8.5768c0-.7438.6064-1.3487 1.3522-1.3487Z" />
+  </svg>
+);
+
+export const SqliteIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M21.678.521c-1.032-.92-2.28-.55-3.513.544a8.71 8.71 0 0 0-.547.535c-2.109 2.237-4.066 6.38-4.674 9.544.237.48.422 1.093.544 1.561a13.044 13.044 0 0 1 .164.703s-.019-.071-.096-.296l-.05-.146a1.689 1.689 0 0 0-.033-.08c-.138-.32-.518-.995-.686-1.289-.143.423-.27.818-.376 1.176.484.884.778 2.4.778 2.4s-.025-.099-.147-.442c-.107-.303-.644-1.244-.772-1.464-.217.804-.304 1.346-.226 1.478.152.256.296.698.422 1.186.286 1.1.485 2.44.485 2.44l.017.224a22.41 22.41 0 0 0 .056 2.748c.095 1.146.273 2.13.5 2.657l.155-.084c-.334-1.038-.47-2.399-.41-3.967.09-2.398.642-5.29 1.661-8.304 1.723-4.55 4.113-8.201 6.3-9.945-1.993 1.8-4.692 7.63-5.5 9.788-.904 2.416-1.545 4.684-1.931 6.857.666-2.037 2.821-2.912 2.821-2.912s1.057-1.304 2.292-3.166c-.74.169-1.955.458-2.362.629-.6.251-.762.337-.762.337s1.945-1.184 3.613-1.72C21.695 7.9 24.195 2.767 21.678.521m-18.573.543A1.842 1.842 0 0 0 1.27 2.9v16.608a1.84 1.84 0 0 0 1.835 1.834h9.418a22.953 22.953 0 0 1-.052-2.707c-.006-.062-.011-.141-.016-.2a27.01 27.01 0 0 0-.473-2.378c-.121-.47-.275-.898-.369-1.057-.116-.197-.098-.31-.097-.432 0-.12.015-.245.037-.386a9.98 9.98 0 0 1 .234-1.045l.217-.028c-.017-.035-.014-.065-.031-.097l-.041-.381a32.8 32.8 0 0 1 .382-1.194l.2-.019c-.008-.016-.01-.038-.018-.053l-.043-.316c.63-3.28 2.587-7.443 4.8-9.791.066-.069.133-.128.198-.194Z" />
+  </svg>
+);
+
+export const WandbIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2.48 0a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zm19.04 0a1.55 1.55 0 1 0 0 3.101 1.55 1.55 0 0 0 0-3.101zM12 2.295a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM2.48 5.272a2.48 2.48 0 1 0 0 4.96 2.48 2.48 0 0 0 0-4.96zm19.04 0a2.48 2.48 0 1 0 0 4.96 2.48 2.48 0 0 0 0-4.96zM12 8.496a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zm-9.52 3.907a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zm19.04 0a1.55 1.55 0 1 0 0 3.102 1.55 1.55 0 0 0 0-3.102zM12 13.767a2.48 2.48 0 1 0 0 4.962 2.48 2.48 0 0 0 0-4.962zm-9.52 3.907a2.48 2.48 0 1 0 .001 4.962 2.48 2.48 0 0 0 0-4.962zm19.04.93a1.55 1.55 0 1 0 0 3.102 1.55 1.55 0 0 0 0-3.101zM12 20.9a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1Z" />
+  </svg>
+);
+
+export const LoraIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none">
+      {/* Frozen weight matrix plus a low-rank A x B adapter */}
+      <rect x="2.5" y="4" width="9" height="16" rx="1.5" fill="currentColor" fillOpacity="0.15" />
+      <rect x="14" y="4" width="3" height="16" rx="1" fill="currentColor" fillOpacity="0.5" />
+      <rect x="18.5" y="10.5" width="3" height="3" rx="0.8" fill="currentColor" />
+      <path d="M5.5 8h3M5.5 12h3M5.5 16h3" />
+    </g>
+  </svg>
+);
+
+export const RagIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none">
+      {/* Document retrieved by a search lens */}
+      <path d="M13 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21H11" />
+      <path d="M13 3l5 5v2" />
+      <path d="M8 9h4M8 13h3" />
+      <circle cx="16.5" cy="16" r="3" fill="currentColor" fillOpacity="0.2" />
+      <path d="M18.7 18.2L21 20.5" />
+    </g>
+  </svg>
+);
+
+export const WebSocketIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none">
+      {/* Full-duplex channel */}
+      <path d="M3 8h15M14 4l4 4-4 4" />
+      <path d="M21 16H6M10 12l-4 4 4 4" />
+    </g>
+  </svg>
+);
+
+export const EvalGaugeIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none">
+      {/* Score gauge */}
+      <path d="M3.5 17a8.5 8.5 0 1 1 17 0" />
+      <path d="M12 17l4-5" strokeWidth="2.2" />
+      <circle cx="12" cy="17" r="1.6" fill="currentColor" />
+      <path d="M6 13.5l1 .6M18 13.5l-1 .6M12 8.5v1.2" />
+    </g>
+  </svg>
+);
+
+export const EvalChecklistIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none">
+      {/* Test cases passing */}
+      <rect x="4" y="3" width="16" height="18" rx="2" fill="currentColor" fillOpacity="0.12" />
+      <path d="M7.5 8.5l1.5 1.5 2.5-3M7.5 15l1.5 1.5 2.5-3" />
+      <path d="M14 8.5h3M14 15h3" />
+    </g>
+  </svg>
+);
+
+export const SpeechMetricIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none">
+      {/* Waveform compared against a reference line */}
+      <path d="M2 12h2l2-5 3 10 3-12 3 9 2-4h5" />
+      <path d="M2 20.5h20" strokeDasharray="2 2.5" strokeWidth="1.5" />
+    </g>
+  </svg>
+);
+
+export const RetrievalMetricIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none">
+      {/* Ranked results: top hit highlighted */}
+      <rect x="3" y="4" width="18" height="4" rx="1.2" fill="currentColor" fillOpacity="0.35" />
+      <path d="M3 12.5h13M3 17h9M3 21h5" />
+    </g>
+  </svg>
+);
+
+export const AudioWaveIcon: React.FC<TechIconProps> = ({ className = "w-6 h-6", size = 24 }) => (
+  <svg viewBox="0 0 24 24" width={size} height={size} className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none">
+      {/* Audio waveform (librosa-style signal analysis) */}
+      <path d="M3 10v4M7 6v12M11 3v18M15 7v10M19 10v4" />
+    </g>
+  </svg>
+);
+
 export const genericTechIcon = (name: string, size: number = 24, className?: string) => {
   const normalized = name.toLowerCase().replace(/[\s\.\-\:_•\/&]/g, '');
   const finalClass = className || "w-6 h-6 transition-colors fill-current";
@@ -264,6 +375,39 @@ export const genericTechIcon = (name: string, size: number = 24, className?: str
       return <VllmIcon size={size} className={finalClass} />;
     case 'assemblyai':
       return <AssemblyAiIcon size={size} className={finalClass} />;
+    case 'whisper':
+    case 'openai':
+      return <OpenAiIcon size={size} className={finalClass} />;
+    case 'webrtc':
+      return <WebrtcIcon size={size} className={finalClass} />;
+    case 'sqlite':
+      return <SqliteIcon size={size} className={finalClass} />;
+    case 'wb':
+    case 'wandb':
+    case 'weightsbiases':
+    case 'weightsandbiases':
+      return <WandbIcon size={size} className={finalClass} />;
+    case 'torchaudio':
+      return <PytorchIcon size={size} className={finalClass} />;
+    case 'librosa':
+      return <AudioWaveIcon size={size} className={finalClass} />;
+    case 'peftlora':
+    case 'peft':
+    case 'lora':
+      return <LoraIcon size={size} className={finalClass} />;
+    case 'rag':
+      return <RagIcon size={size} className={finalClass} />;
+    case 'websockets':
+    case 'websocket':
+      return <WebSocketIcon size={size} className={finalClass} />;
+    case 'ragas':
+      return <EvalGaugeIcon size={size} className={finalClass} />;
+    case 'deepeval':
+      return <EvalChecklistIcon size={size} className={finalClass} />;
+    case 'recall@kmrrndcg':
+      return <RetrievalMetricIcon size={size} className={finalClass} />;
+    case 'wercerrtf':
+      return <SpeechMetricIcon size={size} className={finalClass} />;
     case 'react':
     case 'reactjs':
       return <ReactIcon size={size} className={finalClass} />;
