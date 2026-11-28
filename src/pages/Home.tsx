@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Download, Brain, User, Cpu, Layers, Terminal, Sparkles, Database, Layout, Trophy, Copy, Check, Award, FolderCode, Calendar, Users } from 'lucide-react';
+import { ArrowUpRight, Download, Brain, User, Cpu, Layers, Terminal, Sparkles, Database, Trophy, Copy, Check, Award, FolderCode, Calendar, Users, AudioLines, Gauge } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { ScrollReveal } from '../components/ui/ScrollReveal';
 import { useIntroDone, EASE_OUT_EXPO, HERO_PORTRAIT } from '../lib/intro';
@@ -125,34 +125,39 @@ export const Home: React.FC = () => {
       icon: <Database size={18} />
     },
     {
-      name: 'Frontend UX',
-      percent: 75,
-      desc: 'Creating interactive & responsive interfaces',
-      icon: <Layout size={18} />
+      name: 'Speech Recognition',
+      percent: 80,
+      desc: 'Benchmarking ASR/TTS for real-time voice agents',
+      icon: <AudioLines size={18} />
     }
   ];
 
-  // Tech stack rows
+  // Tech stack rows (kept in sync with the Technical Skills section of the CV)
   const techCategories = [
     {
       label: 'AI & Machine Learning',
-      techs: ['LangGraph', 'LangChain', 'MCP', 'AssemblyAI', 'PyTorch', 'Scikit-learn', 'XGBoost'],
+      techs: ['PyTorch', 'Transformers', 'PEFT/LoRA', 'LangGraph', 'LangChain', 'MCP', 'RAG', 'Scikit-learn'],
       icon: <Brain size={16} />
     },
     {
-      label: 'Backend & Databases',
-      techs: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'ChromaDB', 'Qdrant'],
+      label: 'Speech & Audio',
+      techs: ['Whisper', 'torchaudio', 'librosa', 'WebRTC'],
+      icon: <AudioLines size={16} />
+    },
+    {
+      label: 'Backend & Data',
+      techs: ['Python', 'FastAPI', 'PostgreSQL', 'SQLite', 'Redis', 'Qdrant'],
       icon: <Database size={16} />
     },
     {
-      label: 'Frontend Development',
-      techs: ['TypeScript', 'React', 'Vite', 'HTML/CSS'],
-      icon: <Layout size={16} />
+      label: 'Tools & Infrastructure',
+      techs: ['Docker', 'Git', 'WebSockets', 'Hugging Face', 'vLLM', 'Ollama'],
+      icon: <Terminal size={16} />
     },
     {
-      label: 'Tools & Infrastructure',
-      techs: ['Docker', 'Git', 'Ollama', 'vLLM'],
-      icon: <Terminal size={16} />
+      label: 'Evaluation',
+      techs: ['RAGAS', 'DeepEval', 'Recall@k / MRR / nDCG', 'WER / CER / RTF', 'W&B'],
+      icon: <Gauge size={16} />
     }
   ];
 

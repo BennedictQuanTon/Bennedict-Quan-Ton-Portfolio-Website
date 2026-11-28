@@ -79,7 +79,7 @@ export const publications: Publication[] = [
     timeline: [
       { label: 'Abstract', date: '1 Oct 2026', state: 'done' },
       { label: 'Full paper', date: '8 Oct 2026', state: 'done' },
-      { label: 'Rebuttal', date: '20–24 Nov 2026', state: 'upcoming' },
+      { label: 'Rebuttal', date: '20–24 Nov 2026', state: 'done' },
       { label: 'Notification', date: '21 Dec 2026', state: 'upcoming' },
       { label: 'Conference', date: '3–7 May 2027', state: 'upcoming' },
     ],

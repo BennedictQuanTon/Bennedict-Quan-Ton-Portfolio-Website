@@ -3,6 +3,29 @@ import type { Invitation } from '../types';
 // Newest first
 export const invitations: Invitation[] = [
   {
+    id: 'road-to-devfest-hcmc-2026',
+    event: 'Road to DevFest HCMC 2026 — Agentic AI Track',
+    host: 'Google Developer Group Ho Chi Minh City',
+    hostLogos: [
+      { src: '/assets/images/companies/gdg_hcmc_logo.webp', alt: 'Google Developer Group Ho Chi Minh City' }
+    ],
+    day: '21',
+    month: 'November 2026',
+    when: 'Saturday · Hands-on workshop',
+    venue: 'Ho Chi Minh City',
+    invitedAs: 'Workshop participant · Agentic AI Track',
+    summary:
+      'A Road to DevFest workshop on the Agentic AI track, organised by Google Developer Group Ho Chi Minh City and powered by Google for Developers, with Netcompany as Gold Sponsor and support from GDG on Campus Ho Chi Minh City. I completed the workshop and received a certificate of completion.',
+    highlights: ['Certificate of Completion · Agentic AI Track', 'Build with AI swag kit from GDG HCMC'],
+    photos: [
+      { src: '/assets/images/events/road-to-devfest-2026/team_photo.webp', alt: 'With friends at the Road to DevFest HCMC 2026 Agentic AI Track banner', position: '85% 50%' },
+      { src: '/assets/images/events/road-to-devfest-2026/swag_kit.webp', alt: 'Build with AI T-shirt and GDG HCMC swag kit' }
+    ],
+    proof: [
+      { src: '/assets/images/events/road-to-devfest-2026/certificate.webp', caption: 'Certificate of completion' }
+    ]
+  },
+  {
     id: 'ace-2026-vietnam',
     event: 'ACE 2026 Vietnam — Agentic Computing at the Edge',
     host: 'GIGABYTE × NVIDIA',
