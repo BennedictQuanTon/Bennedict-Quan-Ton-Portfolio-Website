@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Download, Brain, User, Cpu, Layers, Terminal, Sparkles, Database, Trophy, Copy, Check, Award, FolderCode, Calendar, Users, AudioLines, Gauge } from 'lucide-react';
+import { ArrowUpRight, Download, Brain, User, Cpu, Layers, Terminal, Sparkles, Database, Trophy, Copy, Check, Award, FolderCode, Calendar, Users, AudioLines, Gauge, ClipboardCheck } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { ScrollReveal } from '../components/ui/ScrollReveal';
 import { useIntroDone, EASE_OUT_EXPO, HERO_PORTRAIT } from '../lib/intro';
@@ -141,8 +141,13 @@ export const Home: React.FC = () => {
     },
     {
       label: 'Speech & Audio',
-      techs: ['Whisper', 'torchaudio', 'librosa', 'WebRTC'],
+      techs: ['ASR', 'Speaker Verification', 'Keyword Spotting (KWS)', 'VAD', 'Log-mel Features', 'RIR/MUSAN Augmentation', 'TTS Data Synthesis', 'torchaudio', 'librosa', 'Whisper', 'WebRTC', 'Core ML'],
       icon: <AudioLines size={16} />
+    },
+    {
+      label: 'Speech Evaluation',
+      techs: ['WER / CER', 'EER', 'FAR / FRR', 'False Alarms per Hour', 'RTF / Latency', 'Held-out Test Sets'],
+      icon: <Gauge size={16} />
     },
     {
       label: 'Backend & Data',
@@ -151,13 +156,13 @@ export const Home: React.FC = () => {
     },
     {
       label: 'Tools & Infrastructure',
-      techs: ['Docker', 'Git', 'WebSockets', 'Hugging Face', 'vLLM', 'Ollama'],
+      techs: ['Docker', 'Git', 'WebSockets', 'Hugging Face', 'vLLM', 'Ollama', 'Modal'],
       icon: <Terminal size={16} />
     },
     {
-      label: 'Evaluation',
-      techs: ['RAGAS', 'DeepEval', 'Recall@k / MRR / nDCG', 'WER / CER / RTF', 'W&B'],
-      icon: <Gauge size={16} />
+      label: 'LLM & RAG Evaluation',
+      techs: ['RAGAS', 'DeepEval', 'Recall@k / MRR / nDCG', 'W&B'],
+      icon: <ClipboardCheck size={16} />
     }
   ];
 
@@ -293,7 +298,7 @@ export const Home: React.FC = () => {
               </div>
 
               <motion.p {...heroReveal(4)} className="text-base md:text-lg text-text-body leading-relaxed max-w-lg">
-                Passionate about designing enterprise-level agentic workflows, integrating multimodal GenAI systems, and optimizing inference for cost-effective AI solutions.
+                Building agentic AI systems and real-time voice agents: from speech recognition to fine-tuning and optimizing LLM/SLM inference for production.
               </motion.p>
 
               {/* CTA Buttons: two equal columns on phones, inline from sm up */}
@@ -359,7 +364,7 @@ export const Home: React.FC = () => {
 
             <div className="mt-8 space-y-4 max-w-xl">
               <p className="text-base md:text-lg text-text-body leading-relaxed">
-                I am an <span className="text-text-heading font-semibold">AI Engineer Intern</span> and <span className="text-text-heading font-semibold">Undergraduate AI Research Assistant</span> at HCMUT (AITechLab - ML4U), deeply passionate about building scalable, production-grade intelligent systems. My technical focus lies at the intersection of Agentic AI, Speech Recognition (ASR), Real-Time Voice Agents, and LLM/SLM Inference optimization, backed by a solid foundation in Applied Machine Learning and Cloud infrastructure.
+                I am an <span className="text-text-heading font-semibold">AI Engineer Intern</span> and <span className="text-text-heading font-semibold">Undergraduate AI Researcher</span> at HCMUT (AITechLab - ML4U), deeply passionate about building scalable, production-grade intelligent systems. My technical focus lies at the intersection of Agentic AI, Speech Recognition (ASR), Real-Time Voice Agents, and LLM/SLM Inference optimization, backed by a solid foundation in Applied Machine Learning and Cloud infrastructure.
               </p>
               <p className="text-base md:text-lg text-text-body leading-relaxed">
                 From developing core ML pipelines to orchestrating multi-agent architectures with MCP and deploying production-grade systems — every project I take on is focused on maximizing token efficiency, minimal latency, and practical AI engineering.
