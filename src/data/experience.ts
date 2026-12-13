@@ -14,9 +14,10 @@ export const experiences: WorkExperience[] = [
     endDate: 'October 2026',
     isActive: false,
     responsibilities: [
-      'Reduced new-workflow onboarding time by 60% by designing a shared FastAPI and Redis layer that standardizes state, tool execution, and SQL access across LangGraph agents.',
-      'Achieved 94% valid text-to-SQL generation by building LangGraph multi-agent workflows on local LLMs (Ollama), with schema grounding and AST checks before execution.',
-      'Cut mean time to resolve failed agent runs by 45% by adding end-to-end request tracing and structured logging that ties every tool call to one trace ID.'
+      'Remote intern in the AI Engineering Internship Program, building backend services for multi-agent LLM workflows.',
+      'Built a shared FastAPI + Redis layer that gives every LangGraph agent the same session state, tool-execution interface, and guarded SQL access, so a new agent workflow plugs in without its own glue code.',
+      'Built a multi-agent text-to-SQL pipeline on local LLMs (Ollama): schema grounding passes only the relevant tables and columns to the model, and AST validation rejects invalid or unsafe SQL before it reaches the database.',
+      'Added end-to-end tracing and structured logging that tie every tool call (input, output, error, latency) to one trace ID, so a failed agent run can be traced to the exact step that broke.'
     ],
     skills: ['FastAPI', 'LangChain', 'LangGraph', 'Python', 'TypeScript', 'Ollama', 'vLLM', 'Redis'],
     photos: [],
@@ -33,19 +34,20 @@ export const experiences: WorkExperience[] = [
     companyLogo: '/assets/images/companies/bku_logo.webp',
     companyPhoto: undefined,
     location: 'Ho Chi Minh City, Vietnam',
-    role: 'AI Research Assistant',
+    role: 'Undergraduate AI Researcher',
     type: 'Part-time',
     mode: 'On-site',
     startDate: 'August 2026',
     endDate: 'Present',
     isActive: true,
     responsibilities: [
-      'Undergraduate Research Assistant at the Speech Recognition Team from AITechLab - ML4U (HCMUT), under the supervision of Dr. Nguyen Duc Dung.',
-      'Conducting research on Automatic Speech Recognition (ASR), investigating underlying model mechanisms, and benchmarking TTS/STT performance for low-latency, real-time conversational agents.',
-      'Exploring Small Language Models (SLMs) to optimize on-device inference, resource efficiency, and seamless speech-to-speech integration.',
-      'Preprocessing audio datasets, evaluating benchmark metrics (WER, RTF, latency), and contributing to upcoming scientific publications and technical reports.'
+      'Undergraduate AI Researcher in the Speech Processing Team at AITechLab - ML4U (HCMUT), supervised by Dr. Nguyen Duc Dung.',
+      'Research automatic speech recognition (ASR), full-duplex voice agents, and on-device speech-to-speech pipelines.',
+      'Benchmark STT, TTS, and audio LLMs on word error rate (WER), character error rate (CER), real-time factor (RTF), and latency to choose components for real-time voice agents.',
+      'Built the acoustic-scene simulator for AAC-BENCH: it places speech and background sounds in simulated rooms at controlled levels, keeps every stem so each mixture is exactly speech + noise, writes a JSON recipe for every sample, and rebuilds bit-identical audio on rerun.',
+      'Co-authored 2 papers: AAC-BENCH (submitted to AAMAS 2027) and DriftDx, on how small language models fail when their tool catalog changes (first author, submitted to ACIIDS 2027).'
     ],
-    skills: ['Automatic Speech Recognition (ASR)', 'Small Language Models (SLMs)', 'Natural Language Processing (NLP)', 'Speech Recognition', 'TTS/STT', 'Audio Preprocessing', 'Python'],
+    skills: ['Automatic Speech Recognition (ASR)', 'TTS/STT', 'Audio LLMs', 'Speech Evaluation (WER, CER, RTF)', 'Acoustic Simulation', 'Python'],
     photos: [],
     status: 'active'
   },
@@ -55,16 +57,16 @@ export const experiences: WorkExperience[] = [
     companyLogo: '/assets/images/companies/globaltech_logo.webp',
     companyPhoto: undefined, // placeholder
     location: 'Ho Chi Minh City, Vietnam',
-    role: 'Data Annotator and Quality Control',
+    role: 'Speech Data Annotator & Quality Control',
     type: 'Part-time',
     mode: 'Remote',
     startDate: 'May 2026',
     endDate: 'Present',
     isActive: true,
     responsibilities: [
-      'Secured high-quality AI training data, as measured by a flexible weekly throughput of up to ~960 HTML files or 4 hours of .wav audio, by auditing and correcting annotations within JSON files.',
-      'Guaranteed dataset integrity for AI model training, ensuring highest labeling accuracy, by executing rigorous quality control on structural text and acoustic annotations.',
-      'Consistently met strict weekly page-volume targets, proving reliability and attention to detail.'
+      'Correct AI pre-labeled Vietnamese transcripts against the source .wav audio for ASR training data, across 11,000+ segments.',
+      'Tag speaker, audio quality, and noise, music, overlapping-speech, and unclear events, so weak clips can be filtered out before training.',
+      'Run quality control on transcript text and acoustic labels in JSON, handling up to about 4 hours of audio per week.'
     ],
     skills: ['LabelStudio', 'HTML', 'JSON', 'Excel', 'Data Labeling', 'Quality Assurance', 'Data Annotation'],
     photos: [],
