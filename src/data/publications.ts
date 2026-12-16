@@ -70,7 +70,7 @@ export const publications: Publication[] = [
       { name: 'Duc Dung Nguyen' },
     ],
     venue: 'AAMAS 2027',
-    venueFull: 'CORE A* conference · 26th International Conference on Autonomous Agents and Multiagent Systems',
+    venueFull: 'CORE A conference · 26th International Conference on Autonomous Agents and Multiagent Systems',
     status: 'Under Review',
     role: 'Co-author',
     place: 'Hanoi, Vietnam',
