@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Download, Brain, User, Cpu, Layers, Terminal, Sparkles, Database, Trophy, Copy, Check, Award, FolderCode, Calendar, Users, AudioLines, Gauge, ClipboardCheck } from 'lucide-react';
+import { ArrowUpRight, Download, Brain, User, Cpu, Layers, Terminal, Sparkles, Database, Trophy, Copy, Check, Award, FolderCode, Calendar, Users, AudioLines, ClipboardCheck } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { ScrollReveal } from '../components/ui/ScrollReveal';
 import { useIntroDone, EASE_OUT_EXPO, HERO_PORTRAIT } from '../lib/intro';
@@ -145,11 +145,6 @@ export const Home: React.FC = () => {
       icon: <AudioLines size={16} />
     },
     {
-      label: 'Speech Evaluation',
-      techs: ['WER / CER', 'EER', 'FAR / FRR', 'False Alarms per Hour', 'RTF / Latency', 'Held-out Test Sets'],
-      icon: <Gauge size={16} />
-    },
-    {
       label: 'Backend & Data',
       techs: ['Python', 'FastAPI', 'PostgreSQL', 'SQLite', 'Redis', 'Qdrant'],
       icon: <Database size={16} />
@@ -160,8 +155,8 @@ export const Home: React.FC = () => {
       icon: <Terminal size={16} />
     },
     {
-      label: 'LLM & RAG Evaluation',
-      techs: ['RAGAS', 'DeepEval', 'Recall@k / MRR / nDCG', 'W&B'],
+      label: 'Evaluation',
+      techs: ['WER / CER', 'Latency', 'RAGAS', 'DeepEval', 'Recall@k / MRR / nDCG', 'W&B'],
       icon: <ClipboardCheck size={16} />
     }
   ];
