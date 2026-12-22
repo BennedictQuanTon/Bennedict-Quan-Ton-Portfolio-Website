@@ -56,6 +56,12 @@ export interface Project {
     title: string;
     issuer: string;
   };
+  /** Final standings, shown under the certificate in the details view */
+  leaderboard?: {
+    image: string;
+    title: string;
+    issuer: string;
+  };
   /** Project posters, shown side by side in the details view (landscape first, then portrait) */
   posters?: string[];
   /** Personal projects: the project's own logo, shown where competitions show the organizer's */

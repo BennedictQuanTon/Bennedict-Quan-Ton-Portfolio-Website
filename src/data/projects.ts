@@ -220,7 +220,11 @@ export const projects: Project[] = [
       tone: 'silver'
     },
     certificate: {
-      heading: 'Leaderboard',
+      image: '/assets/images/certificates/hackathons/rmit_hackathon_2026.webp',
+      title: 'Certificate of Participation — RMIT Hackathon 2026',
+      issuer: 'RMIT University Vietnam · Team GenData'
+    },
+    leaderboard: {
       image: '/assets/images/rmit-hackathon/leaderboard.webp',
       title: 'RMIT Hackathon 2026 — Private Leaderboard (final standings)',
       issuer: 'Kaggle private leaderboard, RMIT Saigon South teams: RMIT_SGS_GenData_C1 at #18 with 0.98241 macro F1.'

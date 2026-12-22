@@ -471,26 +471,29 @@ export const Vault: React.FC = () => {
                       </div>
                     )}
 
-                    {/* Certificate received for this project */}
-                    {selectedProject.certificate && (
-                      <div className="space-y-3 pt-4 border-t border-border-token/30">
+                    {/* Certificate received for this project, then its final standings */}
+                    {[
+                      selectedProject.certificate && { heading: 'Certificate', ...selectedProject.certificate },
+                      selectedProject.leaderboard && { heading: 'Leaderboard', ...selectedProject.leaderboard },
+                    ].map((proof) => proof && (
+                      <div key={proof.image} className="space-y-3 pt-4 border-t border-border-token/30">
                         <h3 className="text-xs uppercase font-bold tracking-widest text-text-heading flex items-center gap-2">
-                          <Award size={14} className="text-accent" /> {selectedProject.certificate.heading ?? 'Certificate'}
+                          <Award size={14} className="text-accent" /> {proof.heading}
                         </h3>
                         <CertificateFrame
-                          src={selectedProject.certificate.image}
-                          alt={selectedProject.certificate.title}
+                          src={proof.image}
+                          alt={proof.title}
                           onOpen={() => setLightboxItem({
-                            src: selectedProject.certificate!.image,
-                            title: selectedProject.certificate!.title,
-                            subtitle: selectedProject.certificate!.issuer,
+                            src: proof.image,
+                            title: proof.title,
+                            subtitle: proof.issuer,
                           })}
                         />
                         <p className="text-xs font-medium text-text-muted leading-relaxed">
-                          {selectedProject.certificate.issuer}
+                          {proof.issuer}
                         </p>
                       </div>
-                    )}
+                    ))}
                   </div>
                 </div>
 
