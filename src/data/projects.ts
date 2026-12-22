@@ -29,9 +29,10 @@ export const projects: Project[] = [
     ],
     cardStack: ['GPT-Live-1', 'GPT-6.1 Terra', 'GPT Transcribe', 'Structured Outputs', 'WebRTC', 'FastAPI', 'Next.js 16', 'SQLite'],
     outcomes: [
-      'Architected the end-to-end system design and business logic of Alodi, a real-time multimodal AI agent that reached Top 3 Overall at the Sea × OpenAI Regional Codex Hackathon, by specifying a pipeline of GPT-Live-1 voice over WebRTC, GPT Transcribe and GPT-6.1 Terra for the engineering team to build.',
-      'Designed a schema-constrained extraction layer that converts call and memo transcripts into structured delivery context with per-field confidence scores, by defining Structured Outputs schemas and auto-applying only fields scoring ≥ 0.85, with the rest routed to human review.',
-      'Designed deterministic agent guardrails that enforce call windows, retry caps, recording consent and opt-out outside the prompt, by gating each model proposal through a backend policy layer, at a modelled OpenAI cost of about ₫7.2M a month per area.'
+      'Built an agentic delivery-rescue system that reached Top 3 Overall at the Sea × OpenAI Regional Codex Hackathon: after a failed drop it chats, then places a consent-gated Vietnamese AI voice call (GPT-Live-1 over WebRTC) that reads back every field before applying it, with GPT-6.1 Terra, FastAPI, SQLite, and a durable scheduler.',
+      'Designed a model-proposes, backend-decides pipeline: calls and voice memos (GPT Transcribe) become strict Structured Outputs; fields at ≥ 0.85 confidence auto-apply, and the rest go to human review.',
+      'Added a deterministic policy guard for call hours (08:00–20:30), 2 calls per cycle, consent, and opt-out, covered by 30 voice-session tests and 255 team tests.',
+      'Business case: rescue rate from an assumed 25% to a vendor-benchmark 65%, saving an estimated 187.4M VND/month per area.'
     ],
     screens: [
       { src: '/assets/images/alodi/landing.webp', caption: 'Alodi landing page' },
@@ -108,9 +109,9 @@ export const projects: Project[] = [
     ],
     techStack: ['LangGraph', 'NeMo Agent Toolkit', 'NVIDIA NIM', 'MCP', 'FastAPI', 'Redis', 'Qdrant', 'PostgreSQL', 'NeMo Guardrails', 'Next.js'],
     outcomes: [
-      'Led a 4-person team to a Top 10 finish with a multi-agent weather decision system for Tourism, Construction & Agriculture, matching domain experts on 91% of go/no-go calls (120 scenarios) at 4.8s median latency (1,247 runs) on 8× NVIDIA H200, using LangGraph, NeMo Agent Toolkit, and NVIDIA NIM.',
-      'Cut forecast error by 12% MAE vs. the best single source (22% vs. raw GFS, 180 days) by fusing 7 live weather APIs through a 10-tool MCP Server with bias correction, outlier rejection, and an LLM arbiter, using FastAPI and Redis 7.',
-      'Achieved 0 unsafe go-calls across 212 red-team prompts (94% blocked at input, the rest vetoed by a deterministic rule engine) and 87.2% context recovery via a 4-collection RAG layer (~2,000 records) behind NeMo Guardrails, using nv-embedqa-e5-v5, Qdrant, and PostgreSQL 16.'
+      'Led a 4-person team to a Top 10 finish with a multi-agent weather decision system for Tourism, Construction & Agriculture, built on 8× NVIDIA H200 with NeMo Agent Toolkit, LangGraph, and Nemotron-3 Super NIM as arbiter, targeting 91% expert agreement (120 scenarios) at 4.8 s.',
+      'Fused 7 live weather APIs through a 10-tool MCP server with Earth2Studio, bias correction (target MAE −12% vs. the best single source), and cuOpt routing, using FastAPI and Redis 7.',
+      'Built a 4-collection RAG layer (nv-embedqa-e5-v5, Qdrant, PostgreSQL 16) behind NeMo Guardrails, with a deterministic rule engine that can veto any LLM go-call, targeting 0 unsafe calls in 212 red-team prompts.'
     ],
     images: [
       '/assets/images/weatherise/video_poster.webp',
