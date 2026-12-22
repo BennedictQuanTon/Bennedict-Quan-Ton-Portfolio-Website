@@ -45,7 +45,7 @@ export const experiences: WorkExperience[] = [
       'Research automatic speech recognition (ASR), full-duplex voice agents, and on-device speech-to-speech pipelines.',
       'Benchmark STT, TTS, and audio LLMs on word error rate (WER), character error rate (CER), real-time factor (RTF), and latency to choose components for real-time voice agents.',
       'Built the acoustic-scene simulator for AAC-BENCH: it places speech and background sounds in simulated rooms at controlled levels, keeps every stem so each mixture is exactly speech + noise, writes a JSON recipe for every sample, and rebuilds bit-identical audio on rerun.',
-      'Co-authored 2 papers: AAC-BENCH (submitted to AAMAS 2027) and DriftDx, on how small language models fail when their tool catalog changes (first author, submitted to ACIIDS 2027).'
+      'Co-authored 2 papers: AAC-BENCH (accepted to Findings of AAMAS 2027) and DriftDx, on how small language models fail when their tool catalog changes (first author, submitted to ACIIDS 2027).'
     ],
     skills: ['Automatic Speech Recognition (ASR)', 'TTS/STT', 'Audio LLMs', 'Speech Evaluation (WER, CER, RTF)', 'Acoustic Simulation', 'Python'],
     photos: [],

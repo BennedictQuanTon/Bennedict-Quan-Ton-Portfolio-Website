@@ -81,34 +81,36 @@ export const PublicationSection: React.FC = () => (
               <p className="text-sm text-text-muted leading-relaxed">{paper.venueFull}</p>
             </div>
 
-            <ol className="relative mt-6 flex flex-col gap-4 md:mt-8 md:block md:min-h-[5.5rem]">
-              <div className="pointer-events-none absolute top-[4px] right-[5px] left-[5px] hidden h-px bg-border-token/40 md:block" aria-hidden="true" />
-              {paper.timeline.map((step, index) => {
-                const last = paper.timeline.length - 1
-                const place =
-                  index === 0
-                    ? 'md:translate-x-0 md:items-start md:text-left'
-                    : index === last
-                      ? 'md:-translate-x-full md:items-end md:text-right'
-                      : 'md:-translate-x-1/2 md:items-center md:text-center'
-                return (
-                  <li
-                    key={step.label}
-                    aria-current={step.state === 'current' ? 'step' : undefined}
-                    className={`relative flex items-start gap-3 md:absolute md:top-0 md:left-[var(--mark)] md:w-max md:max-w-[11rem] md:flex-col md:gap-2.5 ${place}`}
-                    style={{ '--mark': `${(index / last) * 100}%` } as React.CSSProperties}
-                  >
-                    <span className={`relative z-10 mt-1 h-2.5 w-2.5 shrink-0 rounded-full md:mt-0 ${stepDot[step.state]}`} />
-                    <div className="min-w-0">
-                      <p className={`text-sm md:text-base leading-snug ${step.state === 'upcoming' ? 'text-text-muted' : 'font-semibold text-text-heading'}`}>
-                        {step.label}
-                      </p>
-                      <p className="text-sm text-text-body mt-0.5">{step.date}</p>
-                    </div>
-                  </li>
-                )
-              })}
-            </ol>
+            {paper.timeline && (
+              <ol className="relative mt-6 flex flex-col gap-4 md:mt-8 md:block md:min-h-[5.5rem]">
+                <div className="pointer-events-none absolute top-[4px] right-[5px] left-[5px] hidden h-px bg-border-token/40 md:block" aria-hidden="true" />
+                {paper.timeline.map((step, index, steps) => {
+                  const last = steps.length - 1
+                  const place =
+                    index === 0
+                      ? 'md:translate-x-0 md:items-start md:text-left'
+                      : index === last
+                        ? 'md:-translate-x-full md:items-end md:text-right'
+                        : 'md:-translate-x-1/2 md:items-center md:text-center'
+                  return (
+                    <li
+                      key={step.label}
+                      aria-current={step.state === 'current' ? 'step' : undefined}
+                      className={`relative flex items-start gap-3 md:absolute md:top-0 md:left-[var(--mark)] md:w-max md:max-w-[11rem] md:flex-col md:gap-2.5 ${place}`}
+                      style={{ '--mark': `${(index / last) * 100}%` } as React.CSSProperties}
+                    >
+                      <span className={`relative z-10 mt-1 h-2.5 w-2.5 shrink-0 rounded-full md:mt-0 ${stepDot[step.state]}`} />
+                      <div className="min-w-0">
+                        <p className={`text-sm md:text-base leading-snug ${step.state === 'upcoming' ? 'text-text-muted' : 'font-semibold text-text-heading'}`}>
+                          {step.label}
+                        </p>
+                        <p className="text-sm text-text-body mt-0.5">{step.date}</p>
+                      </div>
+                    </li>
+                  )
+                })}
+              </ol>
+            )}
 
             <a
               href={paper.callUrl}
