@@ -21,6 +21,8 @@ export interface Publication {
   role: string;
   place: string;
   when: string;
+  /** Public paper and project pages, once released */
+  links?: { label: string; url: string }[];
   /** Official main-track call, not a paper PDF */
   callUrl: string;
   /** Review progress, left out once the paper is accepted */
@@ -48,6 +50,10 @@ export const publications: Publication[] = [
     role: 'Co-author',
     place: 'Hanoi, Vietnam',
     when: '3–7 May 2027',
+    links: [
+      { label: 'Paper (arXiv)', url: 'https://arxiv.org/abs/2612.40235' },
+      { label: 'Project page', url: 'https://hieugiaosu.github.io/AAC-Bench/' },
+    ],
     callUrl: 'https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/',
   },
   {
