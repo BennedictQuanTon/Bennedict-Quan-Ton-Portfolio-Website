@@ -112,14 +112,19 @@ export const PublicationSection: React.FC = () => (
               </ol>
             )}
 
-            <a
-              href={paper.callUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-accent hover:text-accent-bright transition-colors"
-            >
-              Conference call <ArrowUpRight size={14} />
-            </a>
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+              {[...(paper.links ?? []), { label: 'Conference call', url: paper.callUrl }].map((link) => (
+                <a
+                  key={link.url}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent-bright transition-colors"
+                >
+                  {link.label} <ArrowUpRight size={14} />
+                </a>
+              ))}
+            </div>
           </article>
         </ScrollReveal>
       ))}
